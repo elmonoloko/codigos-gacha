@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T05:40:00.000Z",
+ "revisado": "2026-12-31T22:28:42.561Z",
  "codigos": [
   {
    "juego": "genshin",
@@ -164,7 +164,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "genshin",
@@ -764,7 +764,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -778,7 +778,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -800,7 +800,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -822,7 +822,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -844,7 +844,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -866,7 +866,7 @@
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -888,7 +888,7 @@
    "nota": "",
    "visto": "2026-12-04T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -902,7 +902,7 @@
    "nota": "",
    "visto": "2026-11-28T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "nikki",
@@ -948,7 +948,7 @@
    "nota": "",
    "visto": "2026-12-25T12:00:00.000Z",
    "vencido": null,
-   "faltas": 0
+   "faltas": 1
   },
   {
    "juego": "cookierun",
@@ -983,6 +983,28 @@
    ],
    "nota": "",
    "visto": "2026-11-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "GENSHIN2026RADIO",
+   "premios": [
+    {
+     "n": "Primogem",
+     "q": 30
+    },
+    {
+     "n": "Mora",
+     "q": 20000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-31T22:28:42.561Z",
    "vencido": null,
    "faltas": 0
   }
