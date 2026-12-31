@@ -1007,6 +1007,260 @@
    "visto": "2026-12-31T22:28:42.561Z",
    "vencido": null,
    "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL2027GIFT",
+   "premios": [
+    {
+     "n": "Lucasprout",
+     "q": 40
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-31T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "9ANAGW395R5Z",
+   "premios": [
+    {
+     "n": "Lucasprout",
+     "q": 60
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-26T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PEPXMAS1225",
+   "premios": [
+    {
+     "n": "Lucasprout",
+     "q": 20
+    },
+    {
+     "n": "Green Sparkler",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-24T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPLCOZYGIFT",
+   "premios": [
+    {
+     "n": "Curio Sea Whistle",
+     "q": 5
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204WINX",
+   "premios": [
+    {
+     "n": "Dough",
+     "q": 100
+    },
+    {
+     "n": "Raw Timber",
+     "q": 10
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204COZY",
+   "premios": [
+    {
+     "n": "Lucasprout",
+     "q": 60
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204MUFFIN",
+   "premios": [
+    {
+     "n": "Dough",
+     "q": 100
+    },
+    {
+     "n": "Broken Wood",
+     "q": 10
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "EB6BZW2FK4YV",
+   "premios": [
+    {
+     "n": "Sea Whistle",
+     "q": 1
+    },
+    {
+     "n": "Lucasprout",
+     "q": 60
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "CUPTPL1204",
+   "premios": [
+    {
+     "n": "Quartz",
+     "q": 1
+    },
+    {
+     "n": "Stone",
+     "q": 10
+    },
+    {
+     "n": "Dough",
+     "q": 100
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204",
+   "premios": [
+    {
+     "n": "Curio Sea Whistle",
+     "q": 10
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204SMURFS",
+   "premios": [
+    {
+     "n": "Dough",
+     "q": 100
+    },
+    {
+     "n": "Flamewood",
+     "q": 10
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204CHIITAN",
+   "premios": [
+    {
+     "n": "Dough",
+     "q": 100
+    },
+    {
+     "n": "Quartz",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204MIRALA",
+   "premios": [
+    {
+     "n": "Dough",
+     "q": 100
+    },
+    {
+     "n": "Broken Wood",
+     "q": 10
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204LIFESIM",
+   "premios": [],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204LOOPY",
+   "premios": [],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204GA",
+   "premios": [],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "petitplanet",
+   "codigo": "PTPL1204PLANET",
+   "premios": [],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
   }
  ]
 }

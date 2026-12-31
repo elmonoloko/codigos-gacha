@@ -1,6 +1,6 @@
 # Códigos gacha
 
-Página con los códigos de 10 gachas, publicada en Vercel. Cada 2 horas GitHub busca códigos nuevos, los guarda y avisa en Discord. Vercel publica el cambio solo.
+Página con los códigos de 11 gachas, publicada en Vercel. Cada 2 horas GitHub busca códigos nuevos, los guarda y avisa en Discord. Vercel publica el cambio solo.
 
 El horario va en GitHub porque el plan gratis de Vercel solo permite una tarea programada al día.
 
