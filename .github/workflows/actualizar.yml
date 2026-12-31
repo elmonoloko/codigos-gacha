@@ -1,0 +1,63 @@
+name: Códigos gacha
+on:
+  schedule:
+    - cron: '23 */2 * * *'   # cada 2 horas
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: Qué quieres hacer
+        type: choice
+        options: [Buscar códigos nuevos, Agregar un código, Quitar un código, Probar Discord]
+      juego:
+        description: Juego (solo para agregar o quitar)
+        type: choice
+        options:
+          - Genshin Impact
+          - 'Honkai: Star Rail'
+          - Zenless Zone Zero
+          - Wuthering Waves
+          - 'GODDESS OF VICTORY: NIKKE'
+          - 'Arknights: Endfield'
+          - Neverness to Everness
+          - Infinity Nikki
+          - Blue Archive
+          - 'CookieRun: Kingdom'
+      codigo:
+        description: Código (solo para agregar o quitar)
+      premio:
+        description: Premio (opcional)
+permissions:
+  contents: write
+concurrency:
+  group: codigos
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar códigos y avisar en Discord
+        id: buscar
+        continue-on-error: true
+        run: node servidor/actualizar.mjs
+        env:
+          DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
+          PAGINA: ${{ vars.PAGINA }}
+          ACCION: ${{ inputs.accion || 'Buscar códigos nuevos' }}
+          JUEGO: ${{ inputs.juego }}
+          CODIGO: ${{ inputs.codigo }}
+          PREMIO: ${{ inputs.premio }}
+      - name: Guardar cambios (Vercel publica solo al recibirlos)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitio/codigos.json
+          git diff --cached --quiet || (git commit -m "Actualizar códigos" && git push)
+      - name: Marcar en rojo si la búsqueda falló
+        if: steps.buscar.outcome == 'failure'
+        run: exit 1
