@@ -1,0 +1,79 @@
+@font-face{font-family:Archivo;src:url(fuentes/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Martian;src:url(fuentes/martian.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{--fondo:#121214;--panel:#1a1a1d;--alto:#242428;--linea:#34343a;--texto:#f0f0f2;--suave:#a9a9b2;--tinta:#111113}
+*{box-sizing:border-box}
+html{color-scheme:dark;background:var(--fondo)}
+body{margin:0;min-height:100vh;display:grid;grid-template-columns:270px minmax(0,1fr);background:var(--fondo);color:var(--texto);font:400 17px/1.45 Archivo,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+button{font:inherit;cursor:pointer}
+input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:var(--c)}
+aside{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-right:1px solid var(--linea);padding-bottom:20px}
+.marca{display:block;padding:26px 22px 22px;font-weight:800;font-stretch:118%;font-size:23px;line-height:1.05;letter-spacing:-.02em;text-decoration:none}
+#indice a,#indice button{display:flex;align-items:center;gap:13px;width:100%;min-height:50px;padding:6px 22px;color:var(--suave);font-size:17px;font-weight:600;text-decoration:none;background:none;border:0;text-align:left}
+#indice span:not(.ficha){flex:1;white-space:nowrap}
+#indice a b{font-weight:700;color:var(--c)}
+#indice a:hover,#indice button:hover{color:#fff}
+#indice a[aria-current]{background:color-mix(in srgb,var(--c) 15%,var(--panel));color:#fff}
+#indice button{font-size:15px;font-weight:500;min-height:44px}
+.ficha{flex:none;width:30px;height:30px;display:grid;place-items:center;background:var(--c);color:var(--tinta);font-weight:800;font-stretch:110%;font-size:16px;line-height:1;border-radius:6px}
+.contenido{width:100%;max-width:1280px;padding:52px 52px 40px}
+.cabeza{display:flex;align-items:center;gap:20px}
+.cabeza .ficha{width:72px;height:72px;font-size:38px;border-radius:12px}
+.cabeza p{margin:0;color:var(--suave);font-weight:500}
+h1{margin:0;font-size:clamp(32px,4.2vw,50px);line-height:1.06;font-weight:800;font-stretch:112%;letter-spacing:-.025em}
+.resumen{margin:22px 0 0;font-size:19px;font-weight:600;color:var(--c)}
+.como{margin:4px 0 0;color:var(--suave);max-width:68ch}
+.titulo{display:flex;justify-content:space-between;align-items:end;gap:8px 20px;margin:44px 0 14px;padding-bottom:10px;border-bottom:3px solid var(--c)}
+h2{margin:0;font-size:24px;line-height:1.15;font-weight:750;font-stretch:108%;letter-spacing:-.01em}
+h2 a{text-decoration:none}h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.titulo>span{color:var(--suave);font-size:16px;text-align:right}
+.filtro{display:flex;align-items:center;gap:10px;color:var(--suave);cursor:pointer;font-size:16px;min-height:32px}
+.derecha{margin-top:18px}
+.filas,.cambios{list-style:none;margin:0;padding:0}
+.filas{display:grid;gap:8px}
+.fila{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 24px;align-items:center;background:linear-gradient(90deg,color-mix(in srgb,var(--c) 17%,var(--panel)),var(--panel) 42%);padding:13px 16px;border-radius:6px}
+.caja{background:var(--tinta);border:1px dashed color-mix(in srgb,var(--c) 60%,#555);padding:9px 13px;border-radius:3px}
+.codigo{font:600 16px/1.35 Martian,monospace;letter-spacing:-.04em;overflow-wrap:anywhere;user-select:all}
+.premios{display:flex;flex-wrap:wrap;gap:2px 16px;color:var(--suave)}
+.premios b{color:var(--texto);font-weight:700}
+.nuevo{color:var(--c);font-weight:700}
+.nota{color:#ff9d9d}
+.acciones{display:flex;gap:8px}
+.acciones>*{min-height:46px;padding:0 17px;display:inline-flex;align-items:center;gap:10px;border:1px solid var(--linea);border-radius:4px;background:var(--fondo);color:var(--texto);font-weight:650;font-size:16px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.acciones>*:hover{border-color:var(--suave)}
+.acciones .fuerte{background:var(--c);border-color:var(--c);color:var(--tinta)}
+.acciones .fuerte:hover{filter:brightness(1.12)}
+.usado{background:var(--panel)}
+.usado .caja,.usado .premios{opacity:.5}
+.usado .codigo{text-decoration:line-through}
+.solo-pendientes .usado{display:none}
+.cambios li{display:grid;grid-template-columns:74px minmax(0,auto) 1fr;gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--linea);color:var(--suave)}
+.cambios .codigo{color:var(--texto);font-size:15px}
+.cambios .fin .codigo{color:var(--suave)}
+.vacio{margin:0;padding:18px;border:1px dashed var(--linea);border-radius:6px;color:var(--suave)}
+.ocultar{margin-top:34px;padding:0;min-height:44px;background:none;border:0;color:var(--suave);text-decoration:underline;text-underline-offset:4px}
+footer{margin-top:56px;color:var(--suave);font-size:15px}
+footer p{margin:0 0 5px}
+#aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,90px);background:var(--texto);color:var(--tinta);font-weight:650;padding:13px 20px;border-radius:4px;transition:transform .2s;max-width:90vw}
+#aviso.ver{transform:translate(-50%,0)}
+@media(max-width:1180px){.fila{grid-template-columns:minmax(0,1fr) auto}.premios{grid-row:2;grid-column:1/-1}.caja{justify-self:start}}
+@media(max-width:860px){
+ body{display:block}
+ aside{height:auto;z-index:2;overflow:visible;padding:0;border-right:0;border-bottom:1px solid var(--linea)}
+ .marca{padding:14px 16px 6px;font-size:19px}
+ #indice{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 6px}
+ #indice a,#indice button{width:auto;flex:none;padding:6px 10px;gap:8px;font-size:16px}
+ #indice .ficha{width:24px;height:24px;font-size:13px;border-radius:5px}
+ .contenido{padding:26px 16px 32px}
+ .cabeza{gap:14px}.cabeza .ficha{width:56px;height:56px;font-size:30px}
+ .cabeza p{font-size:15px}
+ .titulo{margin-top:32px;flex-wrap:wrap}
+ .titulo>span{text-align:left}
+ .fila{grid-template-columns:minmax(0,1fr);padding:14px 12px}
+ .premios{grid-row:auto}
+ .codigo{font-size:15px}
+ .acciones>*{padding:0 13px}.acciones label{margin-left:auto}
+ .cambios li{grid-template-columns:58px minmax(0,1fr);gap:2px 12px}.cambios li span:last-child{grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
