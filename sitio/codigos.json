@@ -1,0 +1,990 @@
+{
+ "revisado": "2026-12-31T05:40:00.000Z",
+ "codigos": [
+  {
+   "juego": "genshin",
+   "codigo": "TSARITSA",
+   "premios": [
+    {
+     "n": "Primogem",
+     "q": 30
+    },
+    {
+     "n": "Mora",
+     "q": 20000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-29T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "HAPPYNEWYEAR",
+   "premios": [
+    {
+     "n": "Mora",
+     "q": 20000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 3
+    },
+    {
+     "n": "Grace of Everwinter",
+     "q": 1
+    },
+    {
+     "n": "Order of the Morning",
+     "q": 1
+    },
+    {
+     "n": "Energy-Replenishing Meal",
+     "q": 1
+    },
+    {
+     "n": "Hoarfrost Soup",
+     "q": 1
+    },
+    {
+     "n": "Iridescent Aria",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-28T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "IVYY41SS212I",
+   "premios": [],
+   "nota": "Puede no funcionar en todas las cuentas",
+   "visto": "2026-12-25T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "GS73XOQOTQ",
+   "premios": [
+    {
+     "n": "Mora",
+     "q": 30000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 3
+    },
+    {
+     "n": "Mystic Enhancement Ore",
+     "q": 5
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-18T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "ULBBS93Q1I7R",
+   "premios": [
+    {
+     "n": "Mora",
+     "q": 10000
+    },
+    {
+     "n": "Adventurer's Experience",
+     "q": 10
+    },
+    {
+     "n": "Fine Enhancement Ore",
+     "q": 5
+    },
+    {
+     "n": "Stir-Fried Fish Noodles",
+     "q": 5
+    },
+    {
+     "n": "Jueyun Chili Chicken",
+     "q": 5
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-18T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "ANASTASYA",
+   "premios": [
+    {
+     "n": "Mora",
+     "q": 20000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 2
+    },
+    {
+     "n": "Mystic Enhancement Ore",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "GS73XIABBB",
+   "premios": [
+    {
+     "n": "Mora",
+     "q": 30000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 3
+    },
+    {
+     "n": "Mystic Enhancement Ore",
+     "q": 5
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "TSARITSASCALLTOARMS",
+   "premios": [
+    {
+     "n": "Primogem",
+     "q": 40
+    },
+    {
+     "n": "Mora",
+     "q": 20000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 3
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "AMONGSNEZHNAYA",
+   "premios": [
+    {
+     "n": "Mora",
+     "q": 20000
+    },
+    {
+     "n": "Hero's Wit",
+     "q": 3
+    },
+    {
+     "n": "Rimecurrant Ice Cream",
+     "q": 1
+    },
+    {
+     "n": "Mint Jelly",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "genshin",
+   "codigo": "BDDXLL2RKD9S",
+   "premios": [
+    {
+     "n": "Primogem",
+     "q": 60
+    },
+    {
+     "n": "Adventurer's Experience",
+     "q": 5
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-04T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "5A5VAMGNBAV3",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 50
+    },
+    {
+     "n": "Credits",
+     "q": 10000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-25T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "STARRAILZZZERO",
+   "premios": [
+    {
+     "n": "Traveler's Guide",
+     "q": 3
+    },
+    {
+     "n": "The Fluffy Multi-Functional Fan Glowstick",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-24T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "CTK5DRQVT48F",
+   "premios": [],
+   "nota": "",
+   "visto": "2026-12-23T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "5S6ZHRWTDNJB",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 60
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "4TKSX77Y58QK",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 30
+    },
+    {
+     "n": "Traveler's Guide",
+     "q": 3
+    },
+    {
+     "n": "Condensed Aether",
+     "q": 5
+    },
+    {
+     "n": "Lost Gold Fragment",
+     "q": 4
+    },
+    {
+     "n": "Credits",
+     "q": 20000
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "CREATIONNYMPH",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 60
+    },
+    {
+     "n": "Fuel",
+     "q": 1
+    },
+    {
+     "n": "Heroic Variable",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "FAREWELL",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 60
+    },
+    {
+     "n": "Fuel",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "OMEGA",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 60
+    },
+    {
+     "n": "Fuel",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "IFYOUAREREADINGTHIS",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 60
+    },
+    {
+     "n": "Fuel",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "hsr",
+   "codigo": "STARRAILGIFT",
+   "premios": [
+    {
+     "n": "Stellar Jade",
+     "q": 50
+    },
+    {
+     "n": "Traveler's Guide",
+     "q": 2
+    },
+    {
+     "n": "Bottled Soda",
+     "q": 5
+    },
+    {
+     "n": "Credits",
+     "q": 10000
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "WITHCECILIA",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 300
+    },
+    {
+     "n": "Senior Investigator Log",
+     "q": 2
+    },
+    {
+     "n": "W-Engine Energy Module",
+     "q": 3
+    },
+    {
+     "n": "Denny",
+     "q": 30000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-30T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "SEASUNBRINGER",
+   "premios": [
+    {
+     "n": "W-Engine Energy Module",
+     "q": 1
+    },
+    {
+     "n": "Denny",
+     "q": 20000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "RETURN2ZZZ",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 60
+    },
+    {
+     "n": "Denny",
+     "q": 6666
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-04T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "ZZZHSRCOLLAB",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 50
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-21T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "HOLLOWRUN34",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 20
+    },
+    {
+     "n": "Denny",
+     "q": 2222
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-21T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "ZZZ34SUNBRINGER",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 60
+    },
+    {
+     "n": "Denny",
+     "q": 6666
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-21T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "LEVELUP34",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 20
+    },
+    {
+     "n": "Denny",
+     "q": 2222
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-21T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "INKSHIFT34",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 20
+    },
+    {
+     "n": "Denny",
+     "q": 2222
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-21T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "zzz",
+   "codigo": "ZENLESSGIFT",
+   "premios": [
+    {
+     "n": "Polychrome",
+     "q": 50
+    },
+    {
+     "n": "Official Investigator Log",
+     "q": 2
+    },
+    {
+     "n": "W-Engine Power Supply",
+     "q": 3
+    },
+    {
+     "n": "Bangboo Algorithm Module",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "wuwa",
+   "codigo": "WUTHERINGGIFT",
+   "premios": [
+    {
+     "n": "Astrite",
+     "q": 50
+    },
+    {
+     "n": "Premium Resonance Potion",
+     "q": 2
+    },
+    {
+     "n": "Medium Revival Inhaler",
+     "q": 2
+    },
+    {
+     "n": "Medium Energy Bag",
+     "q": 2
+    },
+    {
+     "n": "Shell Credit",
+     "q": 10000
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikke",
+   "codigo": "DOROTHY2027GIFT",
+   "premios": [
+    {
+     "n": "Advanced Recruit Voucher",
+     "q": 2
+    },
+    {
+     "n": "Growth Set: 24H",
+     "q": 1
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikke",
+   "codigo": "EDEN2027GIFT",
+   "premios": [
+    {
+     "n": "Advanced Recruit Voucher",
+     "q": 2
+    },
+    {
+     "n": "Ultra Boost Module",
+     "q": 50
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikke",
+   "codigo": "COUNTERS2027GIFT",
+   "premios": [
+    {
+     "n": "Advanced Recruit Voucher",
+     "q": 2
+    },
+    {
+     "n": "Burst Manual Box",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikke",
+   "codigo": "GODDESS2027GIFT",
+   "premios": [
+    {
+     "n": "Advanced Recruit Voucher",
+     "q": 2
+    },
+    {
+     "n": "Code Manual Selection Box",
+     "q": 20
+    },
+    {
+     "n": "Darling for a Day",
+     "q": 3
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikke",
+   "codigo": "MATIS2027GIFT",
+   "premios": [
+    {
+     "n": "Advanced Recruit Voucher",
+     "q": 2
+    },
+    {
+     "n": "Skill Manual Box",
+     "q": 2
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "endfield",
+   "codigo": "ENDFIELDV2",
+   "premios": [],
+   "nota": "",
+   "visto": "2026-12-29T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nte",
+   "codigo": "WINTERGIFTNTE",
+   "premios": [
+    {
+     "n": "Annulith",
+     "q": 30
+    },
+    {
+     "n": "Senior Hunter Guide",
+     "q": 3
+    },
+    {
+     "n": "Fons",
+     "q": 50000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-24T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "ABIRTHDAYSONGFORNIKKI",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 126
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "BIRTHDAYCAKEFORNIKKI",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 126
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "HAPPINESSISAWARMCIRCLE",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 100
+    },
+    {
+     "n": "Shiny Bubbles",
+     "q": 50
+    },
+    {
+     "n": "Bling",
+     "q": 30000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "EVERYFRAMEHAPPYNIKKI",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 100
+    },
+    {
+     "n": "Shiny Bubbles",
+     "q": 50
+    },
+    {
+     "n": "Bling",
+     "q": 30000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "AWINTERWITHNIKKI",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 100
+    },
+    {
+     "n": "Shiny Bubbles",
+     "q": 50
+    },
+    {
+     "n": "Bling",
+     "q": 30000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "BELLSRINGFORNIKKISBDAY",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 500
+    },
+    {
+     "n": "Energy Crystal",
+     "q": 2
+    },
+    {
+     "n": "Bling",
+     "q": 12600
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "ONEANDONLYNIKKI",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 100
+    },
+    {
+     "n": "Shiny Bubbles",
+     "q": 50
+    },
+    {
+     "n": "Bling",
+     "q": 30000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-04T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "BIRTHDAYWISHESFORNIKKI",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 126
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-28T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "MOMOWISHESNIKKILISTENS",
+   "premios": [
+    {
+     "n": "Diamonds",
+     "q": 200
+    },
+    {
+     "n": "Bling",
+     "q": 20000
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "nikki",
+   "codigo": "EYESONTHEGOLDENFEAST",
+   "premios": [
+    {
+     "n": "Headwear: Flavorful Moments",
+     "q": 0
+    }
+   ],
+   "nota": "",
+   "visto": null,
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "bluearchive",
+   "codigo": "SNOWYTEAPARTY26",
+   "premios": [
+    {
+     "n": "Pyroxene",
+     "q": 300
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-25T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "cookierun",
+   "codigo": "YOURHUSBAND2026",
+   "premios": [
+    {
+     "n": "Crystals",
+     "q": 1500
+    },
+    {
+     "n": "Rainbow Cubes",
+     "q": 500
+    },
+    {
+     "n": "Choco Chalk",
+     "q": 500
+    }
+   ],
+   "nota": "",
+   "visto": "2026-12-17T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  },
+  {
+   "juego": "cookierun",
+   "codigo": "CRLOYLOYKRATHONG",
+   "premios": [
+    {
+     "n": "Crystals",
+     "q": 1000
+    }
+   ],
+   "nota": "",
+   "visto": "2026-11-27T12:00:00.000Z",
+   "vencido": null,
+   "faltas": 0
+  }
+ ]
+}
