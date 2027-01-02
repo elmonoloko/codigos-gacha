@@ -1,5 +1,5 @@
 {
- "revisado": "2027-01-01T23:50:09.518Z",
+ "revisado": "2027-01-02T06:43:38.060Z",
  "codigos": [
   {
    "juego": "genshin",
@@ -211,8 +211,8 @@
    ],
    "nota": "",
    "visto": "2026-12-17T12:00:00.000Z",
-   "vencido": null,
-   "faltas": 1
+   "vencido": "2027-01-02T06:43:38.060Z",
+   "faltas": 2
   },
   {
    "juego": "genshin",
@@ -446,8 +446,8 @@
    ],
    "nota": "",
    "visto": "2026-12-30T12:00:00.000Z",
-   "vencido": null,
-   "faltas": 1
+   "vencido": "2027-01-02T06:43:38.060Z",
+   "faltas": 2
   },
   {
    "juego": "zzz",
@@ -1051,8 +1051,8 @@
    ],
    "nota": "",
    "visto": "2026-12-24T12:00:00.000Z",
-   "vencido": null,
-   "faltas": 1
+   "vencido": "2027-01-02T06:43:38.060Z",
+   "faltas": 2
   },
   {
    "juego": "petitplanet",
